@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { WhatsappLogoIcon } from '@phosphor-icons/react/dist/ssr';
-import { collezioni, img, whatsappHref } from '@/lib/content';
+import { collezioni, img, video, whatsappHref, type ImageAsset } from '@/lib/content';
 import { PageHero } from '@/components/ui/PageHero';
 import { SplitReveal } from '@/components/motion/SplitReveal';
 import { FadeUp } from '@/components/motion/FadeUp';
@@ -44,7 +44,8 @@ export default function CollezioniPage() {
               categories={s.categories}
               items={s.items.map((it) => ({
                 ...it,
-                image: img(it.key),
+                image: it.video ? poster(it.video) : img(it.key),
+                video: it.video ? video(it.video) : undefined,
                 href: whatsappHref(`Ciao Vestiamico! Ho visto sul sito questo capo (${s.id}, ${it.category.toLowerCase()}): "${it.alt}". È disponibile nella mia taglia?`),
               }))}
             />
@@ -72,4 +73,10 @@ export default function CollezioniPage() {
       <BreadcrumbJsonLd items={[{ name: 'Collezioni', path: '/collezioni' }]} />
     </>
   );
+}
+
+// un capo in video usa la sua locandina come immagine (sotto al video, e come segnaposto)
+function poster(key: string): ImageAsset {
+  const v = video(key);
+  return { src: v.poster, width: v.width, height: v.height, blur: '' };
 }

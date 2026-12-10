@@ -81,3 +81,8 @@ Registro delle scelte importanti, in ordine cronologico, con il perché.
 - **Al massimo 2 worker di build** (`experimental.cpus: 2`): Next.js ne avvia uno per core meno uno, e su un server condiviso i core possono essere decine. Per 17 pagine statiche due bastano.
 - **Limite noto solo su Windows**: il plugin webpack di Next.js 16.4 cerca `/next-font-loader/` con le barre di Linux, quindi su Windows la build webpack non precarica i font (primo disegno 1,4 s invece di 0,9 s in Lighthouse). Su Linux il preload c'è: verificato su una copia con il percorso normalizzato. Per misure locali su Windows c'è `npm run build:turbopack`.
 - **`engines.node >= 20.9`** in package.json: è il minimo di Next.js 16, così l'hosting sceglie una versione compatibile.
+
+## Collezioni, dicembre 2026
+
+- **Video nella griglia**: un capo può essere un video (campo `video` in collezioni.json). Locandina sotto, video sopra solo a pagina caricata e quando entra nello schermo (hook `useLoopVideo`, condiviso con `LoopVideo`). Il pulsante di pausa sta fuori dal link WhatsApp perché un pulsante dentro un link non è HTML valido.
+- **Filtri e animazioni**: gli ingressi dei capi ancora da scorrere vengono chiusi prima di un cambio filtro, e il passaggio Flip non sta più in un contesto che si annulla a ogni filtro (riportava i capi a posizioni vecchie).

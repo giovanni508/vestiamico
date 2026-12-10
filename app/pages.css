@@ -291,6 +291,24 @@ html.js:not(.intro-done) .page-hero-frame::before {
 .collection-link:focus-visible .collection-frame img {
   transform: scale(1.045);
 }
+/* capo in video: il video si allarga come le foto; pausa sull'angolo alto della cornice, fuori dal link */
+.collection-frame .loop-video-el {
+  transition:
+    opacity 0.9s var(--ease-sartoria),
+    transform 1.2s var(--ease-sartoria);
+}
+.collection-link:hover .collection-frame .loop-video-el,
+.collection-link:focus-visible .collection-frame .loop-video-el {
+  transform: scale(1.045);
+}
+.collection-item--video {
+  position: relative;
+}
+.collection-video-btn {
+  top: 14px;
+  right: 14px;
+  bottom: auto;
+}
 .collection-meta {
   display: flex;
   justify-content: space-between;

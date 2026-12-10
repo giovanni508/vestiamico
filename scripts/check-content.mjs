@@ -14,7 +14,10 @@ const VIDEO_FIELDS = new Set(['video', 'mobileVideo']);
 function walk(node, file) {
   if (Array.isArray(node)) return node.forEach((n) => walk(n, file));
   if (!node || typeof node !== 'object') return;
+  // un capo in video (collezioni) ha come key la chiave del video, non di un'immagine
+  const videoItem = typeof node.video === 'string';
   for (const [k, v] of Object.entries(node)) {
+    if (videoItem && k === 'key') continue;
     if (IMAGE_FIELDS.has(k) && typeof v === 'string') {
       used.add(v);
       if (!media.images[v]) {

@@ -31,6 +31,12 @@ Altre verifiche dell'ultimo giro: tsc, eslint e build puliti; 0 overflow, 0 erro
 - Klarna: "Paga in 3 rate con Klarna, senza interessi a vostro carico." e sotto, in piccolo, "Con una spesa minima di €300 puoi pagare con Klarna."
 - Next.js 16.4.6 per un avviso di sicurezza della 16.4.2.
 
+## Modifiche richieste dal cliente (10 dicembre 2026)
+
+- Collezioni, sezione Donna: tolte tutte le foto precedenti, messe le 8 foto e il video forniti dal cliente (cartella "FILE PER FOCUS"). Le 14 foto non più usate sono state rimosse dal sito.
+- La griglia delle collezioni ora accetta anche un video (pausa sull'angolo, fuori dal link WhatsApp).
+- Corretto un difetto dei filtri presente da prima: usando un filtro prima di scorrere fino in fondo, un capo restava fuori posto e invisibile e la pagina si allargava.
+
 ## Aperto
 
 - Deploy su Hostinger dal repository GitHub (main): build passata a webpack dopo il panic di Turbopack, impostazioni nel README ("Deploy su Hostinger"). Da confermare con il prossimo deploy.

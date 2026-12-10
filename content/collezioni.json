@@ -17,22 +17,15 @@
       "text": "Eleganza e personalità in ogni dettaglio. Lasciati ispirare da capi versatili e contemporanei, ideali per esprimere il tuo stile in ogni occasione.",
       "categories": ["Quotidiano", "Elegante", "Cerimonia", "Accessori"],
       "items": [
-        { "key": "vestiamico-donna-16", "category": "Elegante", "alt": "Abito nero con scollo a V e gonna con spacco, sullo sfondo il mare" },
-        { "key": "casual-donna-3", "category": "Quotidiano", "alt": "Abito rosa cipria con arricciatura in vita, in una via lastricata" },
-        { "key": "abbigliamento-vestiamico-13", "category": "Cerimonia", "alt": "Abito lungo in tulle azzurro a balze sulla scalinata di un teatro" },
-        { "key": "vestiamico-donna-15", "category": "Quotidiano", "alt": "Abito chemisier a fiori viola e verdi con cappello di paglia" },
-        { "key": "mg-1737", "category": "Accessori", "alt": "Collane di perle e catene esposte in negozio" },
-        { "key": "abbigliamento-vestiamico-4", "category": "Elegante", "alt": "Completo giacca e pantalone rosa cipria" },
-        { "key": "vestiamico-donna-4", "category": "Elegante", "alt": "Abito rosso a fascia con applicazioni a rosa" },
-        { "key": "casual-donna-6", "category": "Quotidiano", "alt": "Camicia stampata maculata con jeans chiari" },
-        { "key": "abbigliamento-vestiamico-2", "category": "Cerimonia", "alt": "Abito lungo rosso monospalla con spacco" },
-        { "key": "mg-1729", "category": "Accessori", "alt": "Borsa a mezzaluna in camoscio e stola con strass" },
-        { "key": "vestiamico-donna-12", "category": "Elegante", "alt": "Abito lungo rosa con spalline sottili davanti a un palazzo storico" },
-        { "key": "casual-donna-2", "category": "Quotidiano", "alt": "Completo fluido con pantaloni a palazzo stampati" },
-        { "key": "cerimonia-vestiamico-4", "category": "Cerimonia", "alt": "Abito lungo blu in raso con scollo gioiello in un salone" },
-        { "key": "mg-1681", "category": "Accessori", "alt": "Pochette in tessuto lurex color oro con drappeggio" },
-        { "key": "vestiamico-donna-2", "category": "Quotidiano", "alt": "Polo in maglia bianca con jeans a gamba dritta e borsa gialla" },
-        { "key": "abbigliamento-vestiamico-11", "category": "Elegante", "alt": "Dettaglio di blazer rosa con spilla di piume" }
+        { "key": "donna-pizzo-bordeaux", "category": "Elegante", "alt": "Completo in pizzo bordeaux con camicia a balze e gonna lunga, in una via del centro storico di Palermo" },
+        { "key": "donna-piumino-grigio", "category": "Quotidiano", "alt": "Piumino lungo grigio con pantaloni neri e stivaletti, ai Quattro Canti di Palermo" },
+        { "key": "donna-collana-oro", "category": "Accessori", "alt": "Collana a grandi maglie dorate su top bianco a costine" },
+        { "key": "donna-abito-paillettes", "category": "Cerimonia", "alt": "Abito lungo a fascia rosa cipria ricamato di paillettes" },
+        { "key": "donna-completo-bianco", "video": "donna-completo-bianco", "category": "Elegante", "alt": "Completo bianco con giacca e pantaloni a palazzo, bustier in pizzo nero" },
+        { "key": "donna-cardigan-beige", "category": "Quotidiano", "alt": "Cardigan in maglia beige con bottoni dorati e jeans chiari" },
+        { "key": "donna-smoking-nero", "category": "Elegante", "alt": "Giacca da smoking nera con bustier in pizzo e pantaloni a palazzo" },
+        { "key": "donna-tailleur-bordeaux", "category": "Elegante", "alt": "Tailleur bordeaux con giacca corta e gilet con bottoni dorati" },
+        { "key": "donna-borsa-nera", "category": "Accessori", "alt": "Borsa nera a mano in vetrina tra le decorazioni natalizie" }
       ]
     },
     {
